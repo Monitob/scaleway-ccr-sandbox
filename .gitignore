@@ -1,0 +1,41 @@
+# Logs
+*.log
+.sandbox.log
+.sandbox-error.log
+.sandbox-create.err
+
+# Environment files with secrets
+.env
+.env.local
+env
+*.toml
+
+# Claude configuration files
+CLAUDE.md
+.claude/
+AGENTS.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Snapshot temporary files
+ccr-zai-snapshot-*
+ccr-zai-restore-*
